@@ -1,0 +1,11 @@
+pandas
+openpyxl
+fastapi
+uvicorn
+streamlit
+requests
+python-dotenv
+groq
+plotly
+scikit-learn
+pydantic
